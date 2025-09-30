@@ -4,3 +4,7 @@ function login(username, password) {
 }
 
 module.exports = { login };
+
+function checkCredentials(username, password) {  // опечатка в на
+    return username && password;
+}
